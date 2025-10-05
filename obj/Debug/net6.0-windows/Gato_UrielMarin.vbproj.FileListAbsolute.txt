@@ -1,0 +1,36 @@
+C:\Users\uriel\Desktop\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.vbproj.AssemblyReference.cache
+C:\Users\uriel\Desktop\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.formGato.resources
+C:\Users\uriel\Desktop\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.Resources.resources
+C:\Users\uriel\Desktop\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.vbproj.GenerateResource.cache
+C:\Users\uriel\Desktop\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\uriel\Desktop\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.AssemblyInfoInputs.cache
+C:\Users\uriel\Desktop\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.AssemblyInfo.vb
+C:\Users\uriel\Desktop\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.vbproj.CoreCompileInputs.cache
+C:\Users\uriel\Desktop\Gato_UrielMarin\bin\Debug\net6.0-windows\Gato_UrielMarin.exe
+C:\Users\uriel\Desktop\Gato_UrielMarin\bin\Debug\net6.0-windows\Gato_UrielMarin.deps.json
+C:\Users\uriel\Desktop\Gato_UrielMarin\bin\Debug\net6.0-windows\Gato_UrielMarin.runtimeconfig.json
+C:\Users\uriel\Desktop\Gato_UrielMarin\bin\Debug\net6.0-windows\Gato_UrielMarin.dll
+C:\Users\uriel\Desktop\Gato_UrielMarin\bin\Debug\net6.0-windows\Gato_UrielMarin.pdb
+C:\Users\uriel\Desktop\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.dll
+C:\Users\uriel\Desktop\Gato_UrielMarin\obj\Debug\net6.0-windows\refint\Gato_UrielMarin.dll
+C:\Users\uriel\Desktop\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.pdb
+C:\Users\uriel\Desktop\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.genruntimeconfig.cache
+C:\Users\uriel\Desktop\Gato_UrielMarin\obj\Debug\net6.0-windows\ref\Gato_UrielMarin.dll
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\bin\Debug\net6.0-windows\Gato_UrielMarin.exe
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\bin\Debug\net6.0-windows\Gato_UrielMarin.deps.json
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\bin\Debug\net6.0-windows\Gato_UrielMarin.runtimeconfig.json
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\bin\Debug\net6.0-windows\Gato_UrielMarin.dll
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\bin\Debug\net6.0-windows\Gato_UrielMarin.pdb
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.vbproj.AssemblyReference.cache
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.formGato.resources
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.Resources.resources
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.vbproj.GenerateResource.cache
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.AssemblyInfoInputs.cache
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.AssemblyInfo.vb
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.vbproj.CoreCompileInputs.cache
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.dll
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\obj\Debug\net6.0-windows\refint\Gato_UrielMarin.dll
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.pdb
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\obj\Debug\net6.0-windows\Gato_UrielMarin.genruntimeconfig.cache
+C:\Projects\Visual Basic Projects\Gato_UrielMarin\obj\Debug\net6.0-windows\ref\Gato_UrielMarin.dll
